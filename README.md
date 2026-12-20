@@ -38,6 +38,7 @@ documentation to help users get started with Selenium and improve their automati
     - Click the **+** icon, select **From Maven**.
     - Add the following Maven artifacts:
         - `org.seleniumhq.selenium:selenium-java:latest`
+        - `junit:junit:4.13.1`
         - `commons-io:commons-io:latest`
         - `org.slf4j:slf4j-nop:latest`
 
@@ -59,7 +60,7 @@ documentation to help users get started with Selenium and improve their automati
 
 - **Java JDK**: 11 or newer (tested on 21.0.6)
 - **Selenium WebDriver**: 4.31.0
-- **JUnit**: 4.13.1 (comes bundled with Java setup in most IDEs)
+- **JUnit**: 4.13.1 (not bundled with Java; add it as a dependency)
 - **Commons IO**: 2.11.0
 - **SLF4J NOP**: 1.7.30
 
